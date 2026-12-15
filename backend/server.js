@@ -8,7 +8,7 @@ const app = express();
 app.use(cors({
     origin: [
         'http://localhost:5173',
-        'https://interview-quiz-git-main-naina-nabisaths-projects.vercel.app'
+        'https://frontend-mern-virid.vercel.app'
     ]
 }))
 
